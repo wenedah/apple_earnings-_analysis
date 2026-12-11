@@ -95,7 +95,10 @@ Post-announcement stock performance was measured using:
 Returns were examined over one, three, and five trading sessions following each announcement. See the SQL scripts for the precise price references and trading-session logic.
 
 ## Executive Summary and Key Findings
-[ADD EXECUTIVE SUMMARY HERE]
+
+### Overview of Findings
+
+The analysis revealed that Apple’s earnings surprises had almost no linear relationship with its immediate next session stock returns. However, more positive relationships were observed over five trading sessions, particularly between revenue surprises and subsequent stock performance. These findings suggest that exceeding analyst expectations does not necessarily translate into an immediate positive market reaction.
 
 ![Power BI dashboard](images/powerbi_dashboard.png)
 ### Key Findings

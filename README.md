@@ -96,11 +96,32 @@ Returns were examined over one, three, and five trading sessions following each 
 
 ## Executive Summary and Key Findings
 
-### Overview of Findings
+**Overview of Findings**
 
 The analysis revealed that Apple’s earnings surprises had almost no linear relationship with its immediate next session stock returns. However, more positive relationships were observed over five trading sessions, particularly between revenue surprises and subsequent stock performance. These findings suggest that exceeding analyst expectations does not necessarily translate into an immediate positive market reaction.
 
+Below is the overview dashboard from the Power BI analysis, highlighting the key performance indicators, stock-price reactions, and relationships between earnings surprises and subsequent returns.
+
+
 ![Power BI dashboard](images/powerbi_dashboard.png)
-### Key Findings
-[ADD YOUR VERIFIED KEY FINDINGS HERE]
+
+### Key Observations
+
+**Earnings and Stock Performance**
+
+- Apple's average EPS surprise across the 20 announcements was **4.29%**, while its average revenue surprise was **1.11%**.
+- The average 1-session stock return following earnings announcements was **0.40%**.
+- The strongest 5-session return was **8.59%**, following the January 27, 2022 announcement.
+- The weakest 5-session return was **-7.42%**, following the May 1, 2025 announcement.
+
+## Relationship Between Earnings Surprises and Stock Returns**
+
+- EPS surprise and 1-session returns showed a correlation of **0.099**.
+- Revenue surprise and 1-session returns showed a correlation of **0.102**.
+- Over five sessions, the correlations increased to **0.303** for EPS and **0.376** for revenue.
+
+Revenue surprises showed the strongest observed correlation with five-session stock returns.
+
+These findings are descriptive and do not establish causation or predictive power.
+
 
